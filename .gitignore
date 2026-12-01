@@ -1,0 +1,8 @@
+work/
+*.vcd
+*.wlf
+transcript
+*.out
+__pycache__/
+*.mpf
+*.cr.mti
