@@ -7,7 +7,7 @@ Implementación en Verilog del datapath monociclo MIPS (Patterson y Hennessy, ca
 - **Repositorio:** https://github.com/gerardoortram1905-bit/proyecto-mips
 - **Integrantes:**
   - Integrante A — Gerardo de Jesús Ortiz Ramírez — tipo R, tipo J e integración del datapath
-  - Integrante B — *[Nombre completo]* — tipo I, memorias de datos, extensores y branch
+  - Integrante B — *Alejandro Topete Hernández* — tipo I, memorias de datos, extensores y branch
 
 ## Instrucciones implementadas
 
