@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 640" font-family="Segoe UI, Arial, sans-serif">
+<style>
+.bg{fill:#ffffff} .blk{fill:#eef3fa;stroke:#1f3a63;stroke-width:1.6} .mux{fill:#fff7e6;stroke:#9a6700;stroke-width:1.6}
+.wire{fill:none;stroke:#222;stroke-width:1.4} .ctl{fill:none;stroke:#1f6feb;stroke-width:1.3;stroke-dasharray:4 3}
+.ttl{fill:#1f3a63} .sub{fill:#555} .bus{fill:#7a2e00} .ctltxt{fill:#1f6feb} .lbl{fill:#222} .dot{fill:#222}
+</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect class="bg" width="1080" height="640"/>
+<rect x="30" y="290" width="60" height="90" rx="6" class="blk"/>
+<text x="60.0" y="335.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">PC</text>
+<text x="60.0" y="351.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">u_pc</text>
+<rect x="130" y="180" width="70" height="50" rx="6" class="blk"/>
+<text x="165.0" y="205.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Sumador</text>
+<text x="165.0" y="221.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">+4</text>
+<rect x="140" y="280" width="120" height="120" rx="6" class="blk"/>
+<text x="200.0" y="332.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Memoria de</text>
+<text x="200.0" y="348.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Instrucciones</text>
+<text x="200.0" y="364.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">u_imem</text>
+<rect x="320" y="22" width="190" height="70" rx="8" class="blk"/>
+<text x="415" y="42" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">UnidadControl</text>
+<text x="415" y="57" class="ctltxt" font-size="9" text-anchor="middle" font-weight="normal">RegDst ALUSrc MemtoReg RegWrite</text>
+<text x="415" y="70" class="ctltxt" font-size="9" text-anchor="middle" font-weight="normal">MemRead MemWrite Branch Jump</text>
+<text x="415" y="83" class="ctltxt" font-size="9" text-anchor="middle" font-weight="normal">ExtOp ALUOp[2:0]</text>
+<rect x="430" y="270" width="130" height="150" rx="6" class="blk"/>
+<text x="495.0" y="337.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Banco de</text>
+<text x="495.0" y="353.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Registros</text>
+<text x="495.0" y="369.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">u_banco</text>
+<text x="436" y="299" class="sub" font-size="9" text-anchor="start" font-weight="normal">RA1</text>
+<text x="436" y="329" class="sub" font-size="9" text-anchor="start" font-weight="normal">RA2</text>
+<text x="436" y="384" class="sub" font-size="9" text-anchor="start" font-weight="normal">WA</text>
+<text x="436" y="409" class="sub" font-size="9" text-anchor="start" font-weight="normal">DI</text>
+<text x="554" y="304" class="sub" font-size="9" text-anchor="end" font-weight="normal">DO1</text>
+<text x="554" y="364" class="sub" font-size="9" text-anchor="end" font-weight="normal">DO2</text>
+<text x="495" y="282" class="ctltxt" font-size="9" text-anchor="middle" font-weight="normal"></text>
+<text x="495" y="415" class="ctltxt" font-size="10" text-anchor="middle" font-weight="normal">RegWrite</text>
+<rect x="370" y="390" width="26" height="50" rx="12" class="mux"/>
+<text x="383" y="419.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="375" y="409" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<text x="375" y="429" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<line x1="383" y1="440" x2="383" y2="450" class="ctl"/>
+<text x="383" y="462" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal">RegDst</text>
+<ellipse cx="470" cy="500" rx="50" ry="20" class="blk"/>
+<text x="470" y="504" class="ttl" font-size="12" text-anchor="middle" font-weight="bold">sign_extend</text>
+<ellipse cx="470" cy="555" rx="50" ry="20" class="blk"/>
+<text x="470" y="559" class="ttl" font-size="12" text-anchor="middle" font-weight="bold">zero_extend</text>
+<rect x="545" y="505" width="26" height="50" rx="12" class="mux"/>
+<text x="558" y="534.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="550" y="522" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<text x="550" y="546" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<line x1="558" y1="555" x2="558" y2="565" class="ctl"/>
+<text x="558" y="577" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal">ExtOp</text>
+<rect x="610" y="330" width="26" height="60" rx="12" class="mux"/>
+<text x="623" y="364.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="615" y="349" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<text x="615" y="379" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<line x1="623" y1="390" x2="623" y2="400" class="ctl"/>
+<text x="623" y="412" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal">ALUSrc</text>
+<polygon points="660,270 740,300 740,380 660,410 660,355 675,340 660,325" class="blk"/>
+<text x="705" y="345" class="ttl" font-size="14" text-anchor="middle" font-weight="bold">ALU</text>
+<text x="705" y="360" class="sub" font-size="9" text-anchor="middle" font-weight="normal">u_alu</text>
+<ellipse cx="700" cy="500" rx="50" ry="20" class="blk"/>
+<text x="700" y="504" class="ttl" font-size="12" text-anchor="middle" font-weight="bold">ALUControl</text>
+<rect x="790" y="280" width="120" height="130" rx="6" class="blk"/>
+<text x="850.0" y="337.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Memoria de</text>
+<text x="850.0" y="353.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Datos</text>
+<text x="850.0" y="369.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">u_dmem</text>
+<text x="850" y="296" class="ctltxt" font-size="9" text-anchor="middle" font-weight="normal">MemRead  MemWrite</text>
+<text x="796" y="319" class="sub" font-size="9" text-anchor="start" font-weight="normal">address</text>
+<text x="796" y="389" class="sub" font-size="9" text-anchor="start" font-weight="normal">write_data</text>
+<text x="904" y="384" class="sub" font-size="9" text-anchor="end" font-weight="normal">read_data</text>
+<rect x="950" y="320" width="26" height="60" rx="12" class="mux"/>
+<text x="963" y="354.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="955" y="339" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<text x="955" y="369" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<line x1="963" y1="380" x2="963" y2="390" class="ctl"/>
+<text x="963" y="402" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal">MemtoReg</text>
+<ellipse cx="600" cy="190" rx="35" ry="17" class="blk"/>
+<text x="600" y="194" class="ttl" font-size="12" text-anchor="middle" font-weight="bold">ShiftLeft2</text>
+<rect x="680" y="160" width="70" height="50" rx="6" class="blk"/>
+<text x="715.0" y="185.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Sumador</text>
+<text x="715.0" y="201.0" class="sub" font-size="10" text-anchor="middle" font-weight="normal">branch</text>
+<path d="M800,215 h20 a15,15 0 0 1 0,30 h-20 z" class="blk"/>
+<text x="812" y="234" class="ttl" font-size="9" text-anchor="middle" font-weight="bold">AND</text>
+<rect x="880" y="140" width="26" height="60" rx="12" class="mux"/>
+<text x="893" y="174.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="885" y="154" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<text x="885" y="189" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<line x1="893" y1="200" x2="893" y2="210" class="ctl"/>
+<text x="893" y="222" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal"></text>
+<rect x="560" y="95" width="110" height="40" rx="6" class="blk"/>
+<text x="615.0" y="119.0" class="ttl" font-size="13" text-anchor="middle" font-weight="bold">Concatenador</text>
+<rect x="980" y="90" width="26" height="60" rx="12" class="mux"/>
+<text x="993" y="124.0" class="ttl" font-size="11" text-anchor="middle" font-weight="bold">M</text>
+<text x="985" y="109" class="sub" font-size="9" text-anchor="start" font-weight="normal">0</text>
+<text x="985" y="139" class="sub" font-size="9" text-anchor="start" font-weight="normal">1</text>
+<line x1="993" y1="150" x2="993" y2="160" class="ctl"/>
+<text x="993" y="172" class="ctltxt" font-size="11" text-anchor="middle" font-weight="normal">Jump</text>
+<polyline points="90,335 140,335" class="wire" marker-end="url(#ar)"/>
+<text x="115" y="329" class="bus" font-size="10" text-anchor="middle" font-weight="normal">32</text>
+<polyline points="110,335 110,205" class="wire"/>
+<circle cx="110" cy="335" r="3" class="dot"/>
+<polyline points="110,205 130,205" class="wire" marker-end="url(#ar)"/>
+<text x="122" y="240" class="bus" font-size="11" text-anchor="middle" font-weight="normal">4</text>
+<polyline points="112,220 130,220" class="wire" marker-end="url(#ar)"/>
+<polyline points="200,205 220,205 220,150 880,150" class="wire" marker-end="url(#ar)"/>
+<text x="300" y="145" class="bus" font-size="10" text-anchor="middle" font-weight="normal">PC+4 (32)</text>
+<polyline points="665,150 665,175 680,175" class="wire" marker-end="url(#ar)"/>
+<circle cx="665" cy="150" r="3" class="dot"/>
+<polyline points="540,150 540,125 560,125" class="wire" marker-end="url(#ar)"/>
+<text x="520" y="138" class="bus" font-size="10" text-anchor="end" font-weight="normal">[31:28]</text>
+<circle cx="540" cy="150" r="3" class="dot"/>
+<polyline points="230,280 230,105 560,105" class="wire" marker-end="url(#ar)"/>
+<text x="380" y="100" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[25:0] target</text>
+<polyline points="260,300 300,300 300,60 320,60" class="wire" marker-end="url(#ar)"/>
+<text x="296" y="180" class="bus" font-size="10" text-anchor="end" font-weight="normal">[31:26] opcode</text>
+<polyline points="260,295 430,295" class="wire" marker-end="url(#ar)"/>
+<text x="360" y="290" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[25:21] rs</text>
+<polyline points="260,325 430,325" class="wire" marker-end="url(#ar)"/>
+<text x="300" y="320" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[20:16] rt</text>
+<polyline points="350,325 350,405 370,405" class="wire" marker-end="url(#ar)"/>
+<circle cx="350" cy="325" r="3" class="dot"/>
+<polyline points="260,355 340,355 340,425 370,425" class="wire" marker-end="url(#ar)"/>
+<text x="300" y="350" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[15:11] rd</text>
+<polyline points="260,385 320,385 320,500 420,500" class="wire" marker-end="url(#ar)"/>
+<text x="290" y="380" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[15:0]</text>
+<polyline points="320,500 320,555 420,555" class="wire" marker-end="url(#ar)"/>
+<circle cx="320" cy="500" r="3" class="dot"/>
+<polyline points="396,415 405,415 405,380 430,380" class="wire" marker-end="url(#ar)"/>
+<text x="400" y="375" class="bus" font-size="10" text-anchor="middle" font-weight="normal">5</text>
+<polyline points="230,400 230,600 700,600 700,520" class="wire" marker-end="url(#ar)"/>
+<text x="470" y="595" class="bus" font-size="10" text-anchor="middle" font-weight="normal">[5:0] funct</text>
+<polyline points="520,500 530,500 530,518 545,518" class="wire" marker-end="url(#ar)"/>
+<polyline points="520,555 530,555 530,542 545,542" class="wire" marker-end="url(#ar)"/>
+<polyline points="525,500 525,470 600,470 600,207" class="wire" marker-end="url(#ar)"/>
+<text x="608" y="455" class="bus" font-size="10" text-anchor="start" font-weight="normal">32</text>
+<circle cx="525" cy="500" r="3" class="dot"/>
+<polyline points="571,530 580,530 580,375 610,375" class="wire" marker-end="url(#ar)"/>
+<text x="584" y="520" class="bus" font-size="10" text-anchor="start" font-weight="normal">32</text>
+<polyline points="560,300 660,300" class="wire" marker-end="url(#ar)"/>
+<text x="610" y="295" class="bus" font-size="10" text-anchor="middle" font-weight="normal">32</text>
+<polyline points="560,360 590,360 590,345 610,345" class="wire" marker-end="url(#ar)"/>
+<text x="575" y="355" class="bus" font-size="10" text-anchor="middle" font-weight="normal">32</text>
+<polyline points="590,360 590,445 775,445 775,385 790,385" class="wire" marker-end="url(#ar)"/>
+<circle cx="590" cy="360" r="3" class="dot"/>
+<polyline points="636,360 648,360 648,370 660,370" class="wire" marker-end="url(#ar)"/>
+<polyline points="700,480 700,410" class="wire" marker-end="url(#ar)"/>
+<text x="706" y="465" class="bus" font-size="10" text-anchor="start" font-weight="normal">alu_control (3)</text>
+<text x="760" y="505" class="ctltxt" font-size="10" text-anchor="start" font-weight="normal">ALUOp</text>
+<polyline points="740,350 765,350 765,315 790,315" class="wire" marker-end="url(#ar)"/>
+<text x="752" y="345" class="bus" font-size="10" text-anchor="middle" font-weight="normal">32</text>
+<polyline points="765,315 765,265 935,265 935,335 950,335" class="wire" marker-end="url(#ar)"/>
+<circle cx="765" cy="315" r="3" class="dot"/>
+<polyline points="740,310 780,310 780,235 800,235" class="wire" marker-end="url(#ar)"/>
+<text x="803" y="258" class="bus" font-size="10" text-anchor="start" font-weight="normal">zero</text>
+<text x="796" y="222" class="ctltxt" font-size="10" text-anchor="end" font-weight="normal">Branch</text>
+<polyline points="760,226 800,226" class="ctl" marker-end="url(#ar)"/>
+<polyline points="845,230 893,230 893,200" class="wire" marker-end="url(#ar)"/>
+<text x="870" y="246" class="bus" font-size="10" text-anchor="middle" font-weight="normal">PCSrc</text>
+<polyline points="635,190 680,190" class="wire" marker-end="url(#ar)"/>
+<polyline points="750,185 880,185" class="wire" marker-end="url(#ar)"/>
+<text x="815" y="180" class="bus" font-size="10" text-anchor="middle" font-weight="normal">32</text>
+<polyline points="910,380 930,380 930,365 950,365" class="wire" marker-end="url(#ar)"/>
+<polyline points="976,350 1000,350 1000,255 415,255 415,405 430,405" class="wire" marker-end="url(#ar)"/>
+<text x="700" y="250" class="bus" font-size="10" text-anchor="middle" font-weight="normal">write_data (32)</text>
+<polyline points="906,170 940,170 940,105 980,105" class="wire" marker-end="url(#ar)"/>
+<polyline points="670,115 690,115 690,135 980,135" class="wire" marker-end="url(#ar)"/>
+<text x="830" y="130" class="bus" font-size="10" text-anchor="middle" font-weight="normal">jump_address (32)</text>
+<polyline points="1006,120 1050,120 1050,12 12,12 12,335 30,335" class="wire" marker-end="url(#ar)"/>
+<text x="530" y="8" class="bus" font-size="10" text-anchor="middle" font-weight="normal">pc_next (32)</text>
+<text x="1070" y="630" font-size="10" text-anchor="end" fill="#555">Negro: datos (ancho en bits) · Azul: señales de control · M: multiplexor (entradas 0/1)</text>
+</svg>
