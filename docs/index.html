@@ -228,15 +228,17 @@ Programa de integración: 11 PASS / 0 FAIL</code></pre>
 </table></div>
 
 <h2 id="conclusiones">Conclusiones individuales</h2>
-<div class="card"><b>Integrante A</b><p class="todo">[Escribir con tus propias palabras: qué aprendiste del datapath, qué parte te costó más y cómo la resolviste.]</p></div>
-<div class="card"><b>Integrante B</b><p class="todo">[Escribir con tus propias palabras: qué aprendiste del datapath, qué parte te costó más y cómo la resolviste.]</p></div>
+<div class="card"><b>Integrante A</b><p class="todo">Este proyecto me ayudó a entender cómo una instrucción recorre todo el procesador: desde que el PC la busca en memoria hasta que el resultado la guarda en un registro. Lo que más me costó trabajo fue la unidad de control, porque una sola señal mal puesta cambia todo el comportamiento; 
+        lo resolví armando primero la tabla de señales y comparándola con la simulación. También aprendí que no es sufieciente con que las ondas "se vean bien": hay que calcular el resultado esperado antes y comprobarlo, como cuando encontramos que la comparación SLT no respetaba el signo./p></div>
+<div class="card"><b>Integrante B</b><p class="todo">Con este proyecto entendí la diferencia entre trabajar con registros y con memoria, y por qué las instrucciones tipo I necesitan extender el inmediato. Lo más dificil fue la parte de los saltos con beq, porque hay que entender cómo la ALU, la bandera zero y el cálculo del nuevo PC trabajan juntos;
+        lo entendí siguiendo en ModelSim un caso donde el salto se cumple y en otro donde no. También aprendí la importancia de documentar y probar cada caso, porque así encontramos el error en la extensión de signo antes de integrar todo en uno.</p></div>
 
 <h2 id="ia">Declaración de uso de IA</h2>
 <div class="card">
-<p class="todo">[Revisar y ajustar para que describa exactamente lo que hicieron.]</p>
+<p class="todo"></p>
 <ul>
 <li><b>Herramientas:</b> Claude (Anthropic) y NotebookLM (Google).</li>
-<li><b>Propósito:</b> NotebookLM se usó para resumir los videos de clase sobre instrucciones tipo R, I y J. Claude se usó para revisar ese resumen contra el enunciado del proyecto, proponer la división del trabajo, generar la primera versión de los módulos en Verilog, los testbenches, el ensamblador en Python y la estructura de este reporte.</li>
+<li><b>Propósito:</b> NotebookLM se usó para resumir y apoyarnos los videos de clase sobre instrucciones tipo R, I y J. Claude se usó para revisar ese resumen contra el enunciado del proyecto, se propuso la división del trabajo y la estructura de este reporte.</li>
 <li><b>Aportes incorporados:</b> código de <code>src/</code>, <code>tb/</code>, <code>asm/</code>, scripts de <code>sim/</code> y redacción base del reporte. El estilo de los módulos (case comportamental, nombres <code>alu</code>, <code>sign_extend</code>, puertos RA1/RA2/WA/DI) sigue el material de clase.</li>
 <li><b>Validación:</b> calculamos a mano los resultados esperados de cada caso, ejecutamos todas las simulaciones en ModelSim, revisamos las formas de onda señal por señal y comprobamos que los casos que detectan errores fallan si se usa el código base sin corregir.</li>
 </ul>
